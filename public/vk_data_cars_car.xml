@@ -89,10 +89,9 @@
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>950000</max_benefit>
-      <color>черный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>
-      <description>Автомобиль Geely Okavango, Флагман, 2.0T AMT (200 л.с.), 2026 г., черный</description>
+      <description>Автомобиль Geely Okavango, Флагман, 2.0T AMT (200 л.с.), 2026 г.</description>
       <images>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/L6TVX1S60TY902583/0/full.webp?v=e96bf754a49b</image>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/L6TVX1S60TY902583/1/full.webp?v=798c94e18b62</image>
@@ -341,6 +340,45 @@
       </images>
     </car>
     <car>
+      <unique_id>LB37622ZXTX523659</unique_id>
+      <url>https://geely-partner-saratov.ru/cars/geely-coolray-15-amt-147-hp-exclusive-purple-2026/</url>
+      <mark_id>Geely</mark_id>
+      <folder_id>Coolray</folder_id>
+      <year>2026</year>
+      <vin>LB37622ZXTX523659</vin>
+      <price>2964990</price>
+      <sale_price>2364990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>600000</max_benefit>
+      <color>фиолетовый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Geely Coolray, Exclusive, 1.5 AMT (147 л.с.), 2026 г., фиолетовый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/0/full.webp?v=0c786fdd52a9</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/1/full.webp?v=bec733eaa835</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/2/full.webp?v=2e66fa752474</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/3/full.webp?v=f6e2686bf91f</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/4/full.webp?v=87787cfaeabb</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/5/full.webp?v=b28c6bec1872</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/6/full.webp?v=794f3048ddff</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/7/full.webp?v=f85db901fdb1</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/8/full.webp?v=9e8031443a42</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/9/full.webp?v=957635db7f92</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/10/full.webp?v=723e8bfb16ee</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/11/full.webp?v=265306f50aea</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/12/full.webp?v=707f04e250ca</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/13/full.webp?v=b0a9794e7044</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/14/full.webp?v=c4ef26adf3d3</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/15/full.webp?v=8938d627cdc4</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/16/full.webp?v=a1d626f80263</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/17/full.webp?v=b493e3ae665f</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/18/full.webp?v=f0c8359cc603</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622ZXTX523659/19/full.webp?v=a18c0aa41dfd</image>
+      </images>
+    </car>
+    <car>
       <unique_id>LB3G43S91TX416821</unique_id>
       <url>https://geely-partner-saratov.ru/cars/geely-cityray-15t-dct-147-hp-flagship-silver-metallic-2026/</url>
       <mark_id>Geely</mark_id>
@@ -548,6 +586,8 @@
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S94TX421558/21/full.webp?v=0e8bf2b9112c</image>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S94TX421558/22/full.webp?v=b0e12d34c087</image>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S94TX421558/23/full.webp?v=ca95b75f4d81</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S94TX421558/24/full.webp?v=7644a9d9d6fc</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S94TX421558/25/full.webp?v=ebcbe801bc96</image>
       </images>
     </car>
     <car>
@@ -991,6 +1031,48 @@
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN1TH427015/20/full.webp?v=541c803c4cd1</image>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN1TH427015/21/full.webp?v=4eb99d1324f5</image>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN1TH427015/22/full.webp?v=2c6eb317bd74</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>LB3P11SN2TH411180</unique_id>
+      <url>https://geely-partner-saratov.ru/cars/geely-ex5-hybrid-em-r-15hyb-at-218-hp-max-green-2026/</url>
+      <mark_id>Geely</mark_id>
+      <folder_id>EX5 Гибрид</folder_id>
+      <year>2026</year>
+      <vin>LB3P11SN2TH411180</vin>
+      <price>3829990</price>
+      <sale_price>3329990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>500000</max_benefit>
+      <color>зеленый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Geely EX5 Гибрид, Макс, EM-R 1.5hyb AT (218 л.с.), 2026 г., зеленый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/0/full.webp?v=bb754323c7fa</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/1/full.webp?v=48d49d896c7e</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/2/full.webp?v=6f28d415b696</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/3/full.webp?v=e337230cf8db</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/4/full.webp?v=39bae7756b52</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/5/full.webp?v=ff3e834b69d6</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/6/full.webp?v=b7d9fa1536ef</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/7/full.webp?v=17d51c9a174d</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/8/full.webp?v=2360e8efa97e</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/9/full.webp?v=8e657e426729</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/10/full.webp?v=9f604ca3f603</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/11/full.webp?v=fe1279bcccce</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/12/full.webp?v=1cdbac9a57dd</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/13/full.webp?v=5bc6411ea34b</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/14/full.webp?v=3d4b7b92e92e</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/15/full.webp?v=b6f3c302419d</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/16/full.webp?v=437eeaaaa58b</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/17/full.webp?v=cbc4ddc801db</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/18/full.webp?v=bab086be9ce7</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/19/full.webp?v=e87463fea25b</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/20/full.webp?v=c2e7b2c73c67</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/21/full.webp?v=2f87419bd947</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN2TH411180/22/full.webp?v=a514c9163543</image>
       </images>
     </car>
     <car>
