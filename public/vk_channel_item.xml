@@ -34,8 +34,8 @@
     <title>Geely Preface Luxury 2026</title>
     <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/L6TFS1S89TD010537/0/full.webp?v=ca339571ceab</image_link>
     <price>3329990 RUB</price>
-    <sale_price>2729990 RUB</sale_price>
-    <min_price>2729990 RUB</min_price>
+    <sale_price>2479990 RUB</sale_price>
+    <min_price>2479990 RUB</min_price>
     <max_price>3329990 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely Preface, Luxury, 2.0T DCT (200 л.с.), 2026 г.</description>
@@ -106,8 +106,8 @@
     <title>Geely Coolray Exclusive 2026</title>
     <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z3TX512891/0/full.webp?v=bbd92f5292a7</image_link>
     <price>2964990 RUB</price>
-    <sale_price>2514990 RUB</sale_price>
-    <min_price>2514990 RUB</min_price>
+    <sale_price>2364990 RUB</sale_price>
+    <min_price>2364990 RUB</min_price>
     <max_price>2964990 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely Coolray, Exclusive, 1.5 AMT (147 л.с.), 2026 г.</description>
@@ -274,8 +274,8 @@
     <title>Geely Cityray Люкс 2026</title>
     <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S94TX416537/0/full.webp?v=8edc454c8d3f</image_link>
     <price>3204990 RUB</price>
-    <sale_price>2564990 RUB</sale_price>
-    <min_price>2564990 RUB</min_price>
+    <sale_price>2399990 RUB</sale_price>
+    <min_price>2399990 RUB</min_price>
     <max_price>3204990 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely Cityray, Люкс, 1.5T DCT (147 л.с.), 2026 г.</description>
@@ -322,8 +322,8 @@
     <title>Geely Cityray Люкс 2026</title>
     <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S94TX422211/0/full.webp?v=21ccdae96f0b</image_link>
     <price>3204990 RUB</price>
-    <sale_price>2564990 RUB</sale_price>
-    <min_price>2564990 RUB</min_price>
+    <sale_price>2399990 RUB</sale_price>
+    <min_price>2399990 RUB</min_price>
     <max_price>3204990 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely Cityray, Люкс, 1.5T DCT (147 л.с.), 2026 г.</description>
@@ -338,30 +338,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LB3G43S95TX418409</id>
-    <link>https://geely-partner-saratov.ru/cars/geely-cityray-15t-dct-147-hp-luxury-silver-metallic-2026/</link>
-    <brand>Geely</brand>
-    <model>Cityray</model>
-    <year>2026</year>
-    <title>Geely Cityray Люкс 2026</title>
-    <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S95TX418409/0/full.webp?v=d50a238998d9</image_link>
-    <price>3204990 RUB</price>
-    <sale_price>2564990 RUB</sale_price>
-    <min_price>2564990 RUB</min_price>
-    <max_price>3204990 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Geely Cityray, Люкс, 1.5T DCT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серебряный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LB3G43S95TX418409</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LB3G43S95TX422931</id>
     <link>https://geely-partner-saratov.ru/cars/geely-cityray-15t-dct-147-hp-luxury-white-2026/</link>
     <brand>Geely</brand>
@@ -370,8 +346,8 @@
     <title>Geely Cityray Люкс 2026</title>
     <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S95TX422931/0/full.webp?v=06296eabaf52</image_link>
     <price>3204990 RUB</price>
-    <sale_price>2564990 RUB</sale_price>
-    <min_price>2564990 RUB</min_price>
+    <sale_price>2399990 RUB</sale_price>
+    <min_price>2399990 RUB</min_price>
     <max_price>3204990 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely Cityray, Люкс, 1.5T DCT (147 л.с.), 2026 г.</description>
@@ -418,8 +394,8 @@
     <title>Geely Cityray Люкс 2026</title>
     <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S97TX422932/0/full.webp?v=5686b2559ee0</image_link>
     <price>3204990 RUB</price>
-    <sale_price>2564990 RUB</sale_price>
-    <min_price>2564990 RUB</min_price>
+    <sale_price>2399990 RUB</sale_price>
+    <min_price>2399990 RUB</min_price>
     <max_price>3204990 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely Cityray, Люкс, 1.5T DCT (147 л.с.), 2026 г.</description>
@@ -442,8 +418,8 @@
     <title>Geely Cityray Люкс 2026</title>
     <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S98TX422082/0/full.webp?v=36d0fbab2421</image_link>
     <price>3204990 RUB</price>
-    <sale_price>2564990 RUB</sale_price>
-    <min_price>2564990 RUB</min_price>
+    <sale_price>2399990 RUB</sale_price>
+    <min_price>2399990 RUB</min_price>
     <max_price>3204990 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely Cityray, Люкс, 1.5T DCT (147 л.с.), 2026 г.</description>
@@ -602,6 +578,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LB3P11SN2TH430067</id>
+    <link>https://geely-partner-saratov.ru/cars/geely-ex5-hybrid-em-r-15hyb-at-218-hp-max-white-2026/</link>
+    <brand>Geely</brand>
+    <model>EX5 Гибрид</model>
+    <year>2026</year>
+    <title>Geely EX5 Гибрид Макс 2026</title>
+    <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN1TH427015/0/full.webp?v=d7ec0c61d466</image_link>
+    <price>3829990 RUB</price>
+    <sale_price>3329990 RUB</sale_price>
+    <min_price>3329990 RUB</min_price>
+    <max_price>3829990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Geely EX5 Гибрид, Макс, EM-R 1.5hyb AT (218 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LB3P11SN2TH430067</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LB3P11SN5TH425316</id>
     <link>https://geely-partner-saratov.ru/cars/geely-ex5-hybrid-em-r-15hyb-at-218-hp-max-green-2026/</link>
     <brand>Geely</brand>
@@ -634,8 +634,8 @@
     <title>Geely EX5 Гибрид Макс 2026</title>
     <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN6TH407598/0/full.webp?v=23f26a63937e</image_link>
     <price>3829990 RUB</price>
-    <sale_price>3579990 RUB</sale_price>
-    <min_price>3579990 RUB</min_price>
+    <sale_price>3329990 RUB</sale_price>
+    <min_price>3329990 RUB</min_price>
     <max_price>3829990 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
     <description>Автомобиль Geely EX5 Гибрид, Макс, EM-R 1.5hyb AT (218 л.с.), 2026 г.</description>
@@ -746,6 +746,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LB3P11SN7TH429948</id>
+    <link>https://geely-partner-saratov.ru/cars/geely-ex5-hybrid-em-r-15hyb-at-218-hp-max-white-2026/</link>
+    <brand>Geely</brand>
+    <model>EX5 Гибрид</model>
+    <year>2026</year>
+    <title>Geely EX5 Гибрид Макс 2026</title>
+    <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN7TH422336/0/full.webp?v=4d242ef4a549</image_link>
+    <price>3829990 RUB</price>
+    <sale_price>3329990 RUB</sale_price>
+    <min_price>3329990 RUB</min_price>
+    <max_price>3829990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Geely EX5 Гибрид, Макс, EM-R 1.5hyb AT (218 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LB3P11SN7TH429948</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LB3P11SN8TH412558</id>
     <link>https://geely-partner-saratov.ru/cars/geely-ex5-hybrid-em-r-15hyb-at-218-hp-max-white-2026/</link>
     <brand>Geely</brand>
@@ -838,6 +862,30 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LB3P11SN9TH415923</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>LB3P11SNXTH430012</id>
+    <link>https://geely-partner-saratov.ru/cars/geely-ex5-hybrid-em-r-15hyb-at-218-hp-max-white-2026/</link>
+    <brand>Geely</brand>
+    <model>EX5 Гибрид</model>
+    <year>2026</year>
+    <title>Geely EX5 Гибрид Макс 2026</title>
+    <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN8TH413659/0/full.webp?v=e4c2634e76ba</image_link>
+    <price>3829990 RUB</price>
+    <sale_price>3329990 RUB</sale_price>
+    <min_price>3329990 RUB</min_price>
+    <max_price>3829990 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Geely EX5 Гибрид, Макс, EM-R 1.5hyb AT (218 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>LB3P11SNXTH430012</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
