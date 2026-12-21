@@ -160,6 +160,27 @@
       </images>
     </car>
     <car>
+      <unique_id>LB37622Z5TX530521</unique_id>
+      <url>https://geely-partner-saratov.ru/cars/geely-coolray-15-amt-147-hp-exclusive-purple-2026/</url>
+      <mark_id>Geely</mark_id>
+      <folder_id>Coolray</folder_id>
+      <year>2026</year>
+      <vin>LB37622Z5TX530521</vin>
+      <price>2964990</price>
+      <sale_price>2364990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>600000</max_benefit>
+      <color>фиолетовый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Geely Coolray, Exclusive, 1.5 AMT (147 л.с.), 2026 г., фиолетовый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/0/full.webp?v=8627e193e928</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/1/full.webp?v=2957eda639a7</image>
+      </images>
+    </car>
+    <car>
       <unique_id>LB37622Z6TX527062</unique_id>
       <url>https://geely-partner-saratov.ru/cars/geely-coolray-15-amt-147-hp-exclusive-crystal-white-2026/</url>
       <mark_id>Geely</mark_id>
@@ -199,6 +220,27 @@
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z6TX527062/20/full.webp?v=7cc19ddb5e9f</image>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z6TX527062/21/full.webp?v=54f19f5c41ea</image>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z6TX527062/22/full.webp?v=742660bf152f</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>LB37622Z7TX514496</unique_id>
+      <url>https://geely-partner-saratov.ru/cars/geely-coolray-15-amt-147-hp-exclusive-magnetic-grey-2026/</url>
+      <mark_id>Geely</mark_id>
+      <folder_id>Coolray</folder_id>
+      <year>2026</year>
+      <vin>LB37622Z7TX514496</vin>
+      <price>2964990</price>
+      <sale_price>2364990</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>600000</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Geely Coolray, Exclusive, 1.5 AMT (147 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z7TX514496/0/full.webp?v=ea2257b86112</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z7TX514496/1/full.webp?v=0bb9f4bf94de</image>
       </images>
     </car>
     <car>
