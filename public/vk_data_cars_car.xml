@@ -160,45 +160,6 @@
       </images>
     </car>
     <car>
-      <unique_id>LB37622Z5TX530521</unique_id>
-      <url>https://geely-partner-saratov.ru/cars/geely-coolray-15-amt-147-hp-exclusive-purple-2026/</url>
-      <mark_id>Geely</mark_id>
-      <folder_id>Coolray</folder_id>
-      <year>2026</year>
-      <vin>LB37622Z5TX530521</vin>
-      <price>2964990</price>
-      <sale_price>2364990</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>600000</max_benefit>
-      <color>фиолетовый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Geely Coolray, Exclusive, 1.5 AMT (147 л.с.), 2026 г., фиолетовый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/0/full.webp?v=8627e193e928</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/1/full.webp?v=2957eda639a7</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/2/full.webp?v=baeaef14da36</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/3/full.webp?v=d94688d2460a</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/4/full.webp?v=4278fc5093f1</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/5/full.webp?v=64d84254415a</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/6/full.webp?v=66a5dbeb4d82</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/7/full.webp?v=58565a233482</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/8/full.webp?v=7400ea9a22ec</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/9/full.webp?v=32b7cf9c1d75</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/10/full.webp?v=be5a3bbaa593</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/11/full.webp?v=8b14edcaa25f</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/12/full.webp?v=1be06bbe575e</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/13/full.webp?v=7123b3258bb5</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/14/full.webp?v=adbf52a7b710</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/15/full.webp?v=6c3d23dc263a</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/16/full.webp?v=426ab97067a5</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/17/full.webp?v=ef467db103b9</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/18/full.webp?v=ffbd6c878686</image>
-        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z5TX530521/19/full.webp?v=2cce9f4f492a</image>
-      </images>
-    </car>
-    <car>
       <unique_id>LB37622Z6TX527062</unique_id>
       <url>https://geely-partner-saratov.ru/cars/geely-coolray-15-amt-147-hp-exclusive-crystal-white-2026/</url>
       <mark_id>Geely</mark_id>
@@ -281,6 +242,7 @@
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z7TX514496/21/full.webp?v=82eec3bdfbb6</image>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z7TX514496/22/full.webp?v=f9d23e6c5eb0</image>
         <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z7TX514496/23/full.webp?v=cad0914cdd79</image>
+        <image>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB37622Z7TX514496/24/full.webp?v=fd0c5fd11847</image>
       </images>
     </car>
     <car>
