@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "brand": "Geely",
+    "model": "Cityray",
+    "price": 2399990,
+    "benefit": 805000
+  },
+  {
+    "brand": "Geely",
+    "model": "Coolray",
+    "price": 2364990,
+    "benefit": 600000
+  },
+  {
+    "brand": "Geely",
+    "model": "EX5 Гибрид",
+    "price": 3329990,
+    "benefit": 500000
+  },
+  {
+    "brand": "Geely",
+    "model": "OKAVANGO",
+    "price": 3135990,
+    "benefit": 950000
+  },
+  {
+    "brand": "Geely",
+    "model": "Preface",
+    "price": 2479990,
+    "benefit": 850000
+  }
+]
