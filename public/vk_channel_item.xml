@@ -218,30 +218,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>LB3G43S98TX422082</id>
-    <link>https://geely-partner-saratov.ru/cars/geely-cityray-15t-dct-147-hp-luxury-silver-metallic-2026/</link>
-    <brand>Geely</brand>
-    <model>Cityray</model>
-    <year>2026</year>
-    <title>Geely Cityray Люкс 2026</title>
-    <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3G43S98TX422082/0/full.webp?v=6c925f9c6498</image_link>
-    <price>3204990 RUB</price>
-    <sale_price>2399990 RUB</sale_price>
-    <min_price>2399990 RUB</min_price>
-    <max_price>3204990 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Geely Cityray, Люкс, 1.5T DCT (147 л.с.), 2026 г.</description>
-    <exterior_color>Серебряный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LB3G43S98TX422082</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>LB3G43S9XTX416932</id>
     <link>https://geely-partner-saratov.ru/cars/geely-cityray-15t-dct-147-hp-flagship-silver-metallic-2026/</link>
     <brand>Geely</brand>
@@ -478,54 +454,6 @@
     </mileage>
     <body_style>suv</body_style>
     <vin>LB3P11SN8TH412558</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LB3P11SN8TH413659</id>
-    <link>https://geely-partner-saratov.ru/cars/geely-ex5-hybrid-em-r-15hyb-at-218-hp-max-white-2026/</link>
-    <brand>Geely</brand>
-    <model>EX5 Гибрид</model>
-    <year>2026</year>
-    <title>Geely EX5 Гибрид Макс 2026</title>
-    <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN8TH413659/0/full.webp?v=20bb831fbb98</image_link>
-    <price>3829990 RUB</price>
-    <sale_price>3329990 RUB</sale_price>
-    <min_price>3329990 RUB</min_price>
-    <max_price>3829990 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Geely EX5 Гибрид, Макс, EM-R 1.5hyb AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LB3P11SN8TH413659</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>LB3P11SN9TH415923</id>
-    <link>https://geely-partner-saratov.ru/cars/geely-ex5-hybrid-em-r-15hyb-at-218-hp-max-green-2026/</link>
-    <brand>Geely</brand>
-    <model>EX5 Гибрид</model>
-    <year>2026</year>
-    <title>Geely EX5 Гибрид Макс 2026</title>
-    <image_link>https://img.upspace.ru/cars/geely-partner-saratov.ru/new/LB3P11SN9TH415923/0/full.webp?v=815f773e97c3</image_link>
-    <price>3829990 RUB</price>
-    <sale_price>3329990 RUB</sale_price>
-    <min_price>3329990 RUB</min_price>
-    <max_price>3829990 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Geely EX5 Гибрид, Макс, EM-R 1.5hyb AT (218 л.с.), 2026 г.</description>
-    <exterior_color>Зеленый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>suv</body_style>
-    <vin>LB3P11SN9TH415923</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
