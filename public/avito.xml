@@ -1117,9 +1117,9 @@ Hаш адpec: г. Capaтoв, Уcть-Курдюмскоe шoсcе, зд. 23
 ☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
 		<Price>3204990</Price>
 		<TradeinDiscount>270000</TradeinDiscount>
-		<CreditDiscount>165000</CreditDiscount>
+		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>805000</MaxDiscount>
+		<MaxDiscount>640000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LB3G43S94TX422211/7258e5c539af7b357c5a1075d4eacb12.jpg" />
@@ -1224,9 +1224,9 @@ Hаш адpec: г. Capaтoв, Уcть-Курдюмскоe шoсcе, зд. 23
 ☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
 		<Price>3204990</Price>
 		<TradeinDiscount>270000</TradeinDiscount>
-		<CreditDiscount>165000</CreditDiscount>
+		<CreditDiscount />
 		<InsuranceDiscount />
-		<MaxDiscount>805000</MaxDiscount>
+		<MaxDiscount>640000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images />
 		<Make>Geely</Make>
@@ -1308,10 +1308,10 @@ Hаш адpec: г. Capaтoв, Уcть-Курдюмскоe шoсcе, зд. 23
 
 ☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
 		<Price>2964990</Price>
-		<TradeinDiscount>150000</TradeinDiscount>
+		<TradeinDiscount />
 		<CreditDiscount>200000</CreditDiscount>
 		<InsuranceDiscount />
-		<MaxDiscount>600000</MaxDiscount>
+		<MaxDiscount>450000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LB37622Z3TX512891/c39fa44de2d6399fc1c74c1907c3d199.jpg" />
@@ -2789,10 +2789,10 @@ Hаш адpec: г. Capaтoв, Уcть-Курдюмскоe шoсcе, зд. 23
 
 ☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
 		<Price>3829990</Price>
-		<TradeinDiscount>250000</TradeinDiscount>
+		<TradeinDiscount />
 		<CreditDiscount>150000</CreditDiscount>
 		<InsuranceDiscount />
-		<MaxDiscount>500000</MaxDiscount>
+		<MaxDiscount>250000</MaxDiscount>
 		<Color>Зеленый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/LB3P11SN6TH407598/9e8d3b66d155078471e984db7aeed9a6.jpg" />
@@ -2983,10 +2983,10 @@ Hаш адpec: г. Capaтoв, Уcть-Курдюмскоe шoсcе, зд. 23
 
 ☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
 		<Price>3434990</Price>
-		<TradeinDiscount>170000</TradeinDiscount>
+		<TradeinDiscount />
 		<CreditDiscount>150000</CreditDiscount>
 		<InsuranceDiscount />
-		<MaxDiscount>770000</MaxDiscount>
+		<MaxDiscount>600000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images>
 			<Image url="https://photo.toyotasever.ru/L6TFS1S82TD027597/078eb224d1fe9634629d5dcc59162fb0.jpg" />
@@ -3090,10 +3090,10 @@ Hаш адpec: г. Capaтoв, Уcть-Курдюмскоe шoсcе, зд. 23
 
 ☝️ Гарантия качества предоставляется продавцом. Некоторые компоненты автомобиля не покрываются гарантией.</Description>
 		<Price>3329990</Price>
-		<TradeinDiscount>250000</TradeinDiscount>
+		<TradeinDiscount />
 		<CreditDiscount>150000</CreditDiscount>
 		<InsuranceDiscount />
-		<MaxDiscount>850000</MaxDiscount>
+		<MaxDiscount>600000</MaxDiscount>
 		<Color>Белый</Color>
 		<Images />
 		<Make>Geely</Make>
